@@ -1,0 +1,50 @@
+export const siteConfig = {
+  name: "Suleman Rafique",
+  shortName: "SR",
+  title: "Suleman Rafique — Senior Full Stack Software Engineer",
+  tagline: "Building Digital Systems for the Next Generation",
+  description:
+    "Portfolio and engineering showcase of Suleman Rafique, a Senior Full Stack Software Engineer with 10+ years of experience designing scalable digital products, high-throughput backend services, intelligent AI workflows, and cinematic frontend interfaces.",
+  url: "https://sulemanrafique.dev",
+  ogImage: "https://sulemanrafique.dev/og-image.jpg",
+  author: {
+    name: "Suleman Rafique",
+    email: "suleman@example.com", // Customizable placeholder
+    role: "Senior Full Stack Software Engineer",
+    experienceYears: "10+",
+    location: "Global / Remote",
+    status: "Available for high-impact architecture & engineering contracts",
+    availableForWork: true,
+  },
+  navLinks: [
+    { name: "Work", href: "#work" },
+    { name: "About", href: "#about" },
+    { name: "Philosophy", href: "#philosophy" },
+    { name: "Architecture", href: "#architecture" },
+    { name: "Skills", href: "#skills" },
+    { name: "Experience", href: "#experience" },
+    { name: "Services", href: "#services" },
+    { name: "Contact", href: "#contact" },
+  ],
+  links: {
+    github: "https://github.com",
+    linkedin: "https://linkedin.com",
+    twitter: "https://twitter.com",
+    email: "mailto:suleman@example.com",
+    resume: "/resume.pdf",
+  },
+  seo: {
+    keywords: [
+      "Suleman Rafique",
+      "Full Stack Software Engineer",
+      "Senior Software Engineer",
+      "Distributed Systems",
+      "Cloud Architecture",
+      "Next.js Developer",
+      "React Three Fiber",
+      "TypeScript",
+      "Node.js",
+      "AI Systems Engineering",
+    ],
+  },
+};
